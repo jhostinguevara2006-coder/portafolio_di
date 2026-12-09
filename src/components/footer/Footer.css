@@ -1,0 +1,10 @@
+.footer{
+    padding: 1rem;
+    color: solid bisque 2px;
+}
+
+.footer__contacto,
+.footer__numero{
+     text-align: center;
+     display: flex;
+}
