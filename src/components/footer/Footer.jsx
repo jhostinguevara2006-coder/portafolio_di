@@ -1,16 +1,24 @@
 import "./Footer.css"
+import mail from "../../assets/mail.svg"
 
 const Footer = () => {
   return (
-    <div className="footer">
-        <div className="caja1">
-            <h3 className="footer_contacto">Contactame</h3>
+    <footer className="container" id="contact">
+      <div className="footer">
+        <h2 className="footer__title">Contactame</h2>
+        <div className="footer__icons">
+          <a href="#" className="fa-brands fa-facebook"></a>
+          <a href="#" className="fa-brands fa-x"></a>
+          <a href="#" className="fa-brands fa-github"></a>
+          <a href="#" className="fa-brands fa-whatsapp"></a>
+        </div>
+        <p className="footer__copy">Derechos Reservados &copy;</p>
+      </div>
+      <figure className="footer__img">
+        <img src={mail} alt="contacto" className="footer__picture" />
 
-        </div>
-        <div className="caja2">
-            <h3 className="footer_numero">numeros</h3>
-        </div>
-    </div>
+      </figure>
+    </footer>
   )
 }
 
